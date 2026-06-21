@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+runs/
+Dataset/
+*.pt
+*.pyc
+chroma_db/
